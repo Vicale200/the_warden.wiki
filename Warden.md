@@ -27,7 +27,8 @@ You can change his health and also an option for disable his generation:
 **Warden Health/Default Value:** 500
 **Warden Generation/Default Value** True 
 
-> # **WARDEN DEVELOPMENT**
+***
+# **WARDEN DEVELOPMENT**
 
 ## **MODEL**
 
@@ -57,4 +58,3 @@ First the animations were made on the mob renderer as most of my mods but on new
 
 ![](https://i.ibb.co/zHRqyVM/warden-blockbench-animations.png)
 
-<
