@@ -23,6 +23,5 @@ You need to activate a sculk shrieker. (More information in ...)
 ## CONFIG
 
 You can change his health and also an option for disable his generation:
-
-###**Warden Health/Default Value:** 500
-###**Warden Generation/Default Value** True 
+**Warden Health/Default Value:** 500
+**Warden Generation/Default Value** True 
