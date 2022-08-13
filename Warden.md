@@ -19,7 +19,7 @@ _500pts_
 
 ## SPAWN METHOD
 
-You need to activate a sculk shrieker. (More information in ...)
+You need to activate a sculk shrieker. (More information in [SCULK SHRIEKER](https://github.com/Vicale200/the_warden/wiki/Sculk-Shrieker))
 
 ## CONFIG
 
