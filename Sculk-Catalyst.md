@@ -2,12 +2,12 @@
 
 ## **DESCRIPTION**
 
-This is the causant of the sculk propagation when an entity dies. The range is 14x14x14, very similar as the sculk sensor.    
+This is the causant of the sculk propagation when an entity dies. The range is 14x14x14, very similar as the sculk sensor.       
 
 ## **STATISTICS**
 
-**Blast resistance:** 3
-**Break resistance:** 5       
+**Blast resistance:** 3        
+**Break resistance:** 5           
 **Harvest tool:** Hoe        
 
 ## **HOW IT WORKS**
