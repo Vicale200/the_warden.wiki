@@ -1,2 +1,8 @@
 # LINKS
 
+[**WARDEN**](https://github.com/Vicale200/the_warden/wiki/Warden)         
+
+[**SCULK SHRIEKER**](https://github.com/Vicale200/the_warden/wiki/Sculk-Shrieker)         
+
+
+
