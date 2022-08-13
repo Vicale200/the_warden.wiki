@@ -22,7 +22,7 @@ This block is a waterloggable block. It has some data values it uses for Warden 
 
 ## 1.16.5 GENERATION
 
-`@Override
+    @Override
     public void tick(BlockState state, ServerWorld world, BlockPos pos, Random random) {
         super.tick(state, world, pos, random);
         this.blocked = false;
@@ -79,13 +79,14 @@ This block is a waterloggable block. It has some data values it uses for Warden 
                     }
                 }
             }
-        } else if (state.getValue(SculkShrieker.PHASE) == ShriekerPhases.ANGRY && !state.getValue(SculkShrieker.GENERATED) && state.getValue(SculkShrieker.TIMER) == 0 &&
+        } else if (state.getValue(SculkShrieker.PHASE) == ShriekerPhases.ANGRY && !state.getValue(SculkShrieker.GENERATED) && 
+          state.getValue(SculkShrieker.TIMER) == 0 &&
                 !this.blocked && world.getDifficulty() != Difficulty.PEACEFUL && list!=null) {
             this.generated = false;
             this.generateWarden(pos.getX(),pos.getY(),pos.getZ(),world,random);
             world.setBlockAndUpdate(pos, state.setValue(SculkShrieker.PHASE, ShriekerPhases.CHILL).setValue(SculkShrieker.TIMER, 60));
         }
-    }
-`
+     }
+
 
 ## 1.18.2 GENERATION
