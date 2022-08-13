@@ -2,11 +2,11 @@
 
 ![](https://i.ibb.co/93Ypcrs/2022-07-10-23-14-57.png)
 
-## **Description**
+## **DESCRIPTION**
 
 This mob is blind and he can detect you just with sounds. This mod comes from Minecraft vanilla 1.19.
 
-## **Statistics**
+## **STATISTICS**
 
 ### Health
 _500pts_
