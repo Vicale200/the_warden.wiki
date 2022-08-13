@@ -12,9 +12,10 @@ This mob is blind and he can detect you just with sounds. This mod comes from Mi
 _500pts_
 
 ### Melee damage
-**EASY:** 18pts
-**MEDIUM:** 30pts
-**HARD:** 45pts
+
+**EASY:** 18pts     
+**MEDIUM:** 30pts       
+**HARD:** 45pts       
 
 ## SPAWN METHOD
 
@@ -55,3 +56,5 @@ Used everytime his heart sounds.
 First the animations were made on the mob renderer as most of my mods but on newer versions I'm using geckolib.
 
 ![](https://i.ibb.co/zHRqyVM/warden-blockbench-animations.png)
+
+<
