@@ -8,6 +8,8 @@ Here you can find the changelog and update checker. Also more information about 
 
 ## Links
 
+[**HOME**](https://github.com/Vicale200/the_warden/wiki)       
+
 [**WARDEN**](https://github.com/Vicale200/the_warden/wiki/Warden)
 
 [**SCULK SHRIEKER**](https://github.com/Vicale200/the_warden/wiki/Sculk-Shrieker)
