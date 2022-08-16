@@ -20,7 +20,7 @@ _500pts_
 ### Range damage
 
 **EVERY DIFFICULTY** 14pts     
-See ..........       
+See **[SONIC BOOM](https://github.com/Vicale200/the_warden/wiki/Sonic-Boom)**      
 
 ## SPAWN METHOD
 
