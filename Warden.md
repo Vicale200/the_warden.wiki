@@ -15,7 +15,12 @@ _500pts_
 
 **EASY:** 18pts     
 **MEDIUM:** 30pts       
-**HARD:** 45pts       
+**HARD:** 45pts
+
+### Range damage
+
+**EVERY DIFFICULTY** 14pts     
+See ..........       
 
 ## SPAWN METHOD
 
