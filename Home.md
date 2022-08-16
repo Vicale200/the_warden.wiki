@@ -14,3 +14,4 @@ Here you can find the changelog and update checker. Also more information about 
 
 [**SCULK SHRIEKER**](https://github.com/Vicale200/the_warden/wiki/Sculk-Shrieker)
 
+[**SCULK PROPAGATION**](https://github.com/Vicale200/the_warden/wiki/Sculk-Propagation)             
