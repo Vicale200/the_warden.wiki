@@ -57,6 +57,10 @@ This is used just when the Warden hears something.
 
 Used everytime his heart sounds.
 
+### warden_dots.png       
+
+Used for the glowing dots.       
+
 ## **Animations**
 
 First the animations were made on the mob renderer as most of my mods but on newer versions I'm using geckolib.
@@ -65,6 +69,6 @@ First the animations were made on the mob renderer as most of my mods but on new
 
 ### **Sonic boom animation**     
 
-![image](https://user-images.githubusercontent.com/101032481/190933427-05f21ee0-9426-4f44-aa36-85e9cffd39ba.png)
+![image](https://i.ibb.co/2g2RNnT/warden-sonic-boom.gif)
 
 
