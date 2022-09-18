@@ -63,3 +63,8 @@ First the animations were made on the mob renderer as most of my mods but on new
 
 ![](https://i.ibb.co/zHRqyVM/warden-blockbench-animations.png)
 
+### **Sonic boom animation**     
+
+![image](https://user-images.githubusercontent.com/101032481/190933427-05f21ee0-9426-4f44-aa36-85e9cffd39ba.png)
+
+
