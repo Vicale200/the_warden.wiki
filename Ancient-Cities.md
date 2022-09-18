@@ -1,6 +1,6 @@
 # **ANCIENT CITIES 1.18.2**
 
-Ancient cities will generate on negative height and this cities contains the next pieces:        
+Ancient cities will generate on negative height and this cities can contain the next pieces:        
 
 * **Big portal:** This is the center of the structure and you can find redstone mecanisms.
 * **Roads:** You can find a huge list of bridges or roads on this structure. (It can be generated with loot).
